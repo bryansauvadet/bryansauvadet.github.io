@@ -42,10 +42,7 @@ format:
 <section class="updates">
   <div class="updates-head"><h2>最新情報</h2><a href="/ja/notebook.html">すべて見る →</a></div>
   <div class="updates-grid">
-    <article class="update-card">
-      <img class="update-thumb" src="/assets/images/buddhist-architecture-five-monuments-20261019.jpg" alt="インドと東アジアの仏教建築" loading="lazy">
-      <div><div class="update-type">テーマ別研究</div><h3>仏教建築の歴史</h3><p>インド・中国・韓国・日本・ベトナムの仏教建築を、8つの大部を通して比較する視覚的な建築史です。</p><a class="update-link" href="/ja/maps/histoire-architecture-bouddhique.html">研究を見る →</a></div>
-    </article>
+    
     <article class="update-card">
       <img class="update-thumb" src="/assets/images/buddhist-art-dictionary-vignette.webp" alt="仏教美術多言語辞典" loading="lazy">
       <div><div class="update-type">データベース</div><h3>仏教美術多言語辞典</h3><p>仏教美術・美術史・考古学の2,207項目を、フランス語・英語・サンスクリット語・チベット語・韓国語・日本語・中国語・ベトナム語で対照します。</p><a class="update-link" href="/ja/databases/multilingual-buddhist-art-dictionary.html">辞典を見る →</a></div>

@@ -42,10 +42,7 @@ format:
 <section class="updates">
   <div class="updates-head"><h2>最新更新</h2><a href="/zh-hant/notebook.html">查看全部更新 →</a></div>
   <div class="updates-grid">
-    <article class="update-card">
-      <img class="update-thumb" src="/assets/images/buddhist-architecture-five-monuments-20261019.jpg" alt="印度與東亞佛教建築" loading="lazy">
-      <div><div class="update-type">專題研究</div><h3>佛教建築史</h3><p>以八大部分比較印度、中國、韓國、日本與越南佛教建築的形制、功能、材料與神聖景觀。</p><a class="update-link" href="/zh-hant/maps/histoire-architecture-bouddhique.html">查看專題 →</a></div>
-    </article>
+    
     <article class="update-card">
       <img class="update-thumb" src="/assets/images/buddhist-art-dictionary-vignette.webp" alt="佛教藝術多語辭典" loading="lazy">
       <div><div class="update-type">資料庫</div><h3>佛教藝術多語辭典</h3><p>對照2,207筆佛教藝術、藝術史與考古學條目，涵蓋法語、英語、梵語、藏語、韓語、日語、中文與越南語。</p><a class="update-link" href="/zh-hant/databases/multilingual-buddhist-art-dictionary.html">瀏覽辭典 →</a></div>

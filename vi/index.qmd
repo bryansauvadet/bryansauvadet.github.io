@@ -42,10 +42,7 @@ format:
 <section class="updates">
   <div class="updates-head"><h2>Cập nhật mới nhất</h2><a href="/vi/notebook.html">Xem tất cả →</a></div>
   <div class="updates-grid">
-    <article class="update-card">
-      <img class="update-thumb" src="/assets/images/buddhist-architecture-five-monuments-20261019.jpg" alt="Kiến trúc Phật giáo tại Ấn Độ và Đông Á" loading="lazy">
-      <div><div class="update-type">Nghiên cứu chuyên đề</div><h3>Lịch sử kiến trúc Phật giáo</h3><p>Một lịch sử trực quan và so sánh về kiến trúc Phật giáo tại Ấn Độ, Trung Quốc, Triều Tiên, Nhật Bản và Việt Nam, được tổ chức thành tám phần lớn.</p><a class="update-link" href="/vi/maps/histoire-architecture-bouddhique.html">Xem chuyên đề →</a></div>
-    </article>
+    
     <article class="update-card">
       <img class="update-thumb" src="/assets/images/buddhist-art-dictionary-vignette.webp" alt="Từ điển đa ngữ về nghệ thuật Phật giáo" loading="lazy">
       <div><div class="update-type">Cơ sở dữ liệu</div><h3>Từ điển đa ngữ về nghệ thuật Phật giáo</h3><p>Đối chiếu 2.207 mục về nghệ thuật Phật giáo, lịch sử nghệ thuật và khảo cổ học bằng tiếng Pháp, Anh, Phạn, Tạng, Hàn, Nhật, Trung và Việt.</p><a class="update-link" href="/vi/databases/multilingual-buddhist-art-dictionary.html">Khám phá từ điển →</a></div>

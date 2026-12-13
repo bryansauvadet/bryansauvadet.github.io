@@ -42,10 +42,7 @@ format:
 <section class="updates">
   <div class="updates-head"><h2>최신 업데이트</h2><a href="/ko/notebook.html">모든 업데이트 보기 →</a></div>
   <div class="updates-grid">
-    <article class="update-card">
-      <img class="update-thumb" src="/assets/images/buddhist-architecture-five-monuments-20261019.jpg" alt="인도와 동아시아의 불교 건축" loading="lazy">
-      <div><div class="update-type">주제 연구</div><h3>불교 건축의 역사</h3><p>인도·중국·한국·일본·베트남의 불교 건축을 8개 대주제로 구성해 비교하는 시각적 역사 연구입니다.</p><a class="update-link" href="/ko/maps/histoire-architecture-bouddhique.html">연구 보기 →</a></div>
-    </article>
+    
     <article class="update-card">
       <img class="update-thumb" src="/assets/images/buddhist-art-dictionary-vignette.webp" alt="불교미술 다국어 사전" loading="lazy">
       <div><div class="update-type">데이터베이스</div><h3>불교미술 다국어 사전</h3><p>불교미술·미술사·고고학 2,207개 항목을 프랑스어·영어·산스크리트어·티베트어·한국어·일본어·중국어·베트남어로 대조합니다.</p><a class="update-link" href="/ko/databases/multilingual-buddhist-art-dictionary.html">사전 보기 →</a></div>

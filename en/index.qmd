@@ -42,10 +42,7 @@ format:
 <section class="updates">
   <div class="updates-head"><h2>Latest updates</h2><a href="/en/notebook.html">View all updates →</a></div>
   <div class="updates-grid">
-    <article class="update-card">
-      <img class="update-thumb" src="/assets/images/buddhist-architecture-five-monuments-20261019.jpg" alt="Buddhist monuments in India and East Asia" loading="lazy">
-      <div><div class="update-type">Thematic study</div><h3>History of Buddhist Architecture</h3><p>A comparative visual history of Buddhist architecture across India, China, Korea, Japan, and Vietnam, structured into eight major sections.</p><a class="update-link" href="/en/maps/histoire-architecture-bouddhique.html">View study →</a></div>
-    </article>
+    
     <article class="update-card">
       <img class="update-thumb" src="/assets/images/buddhist-art-dictionary-vignette.webp" alt="Multilingual Dictionary of Buddhist Art" loading="lazy">
       <div><div class="update-type">Database</div><h3>Multilingual Dictionary of Buddhist Art</h3><p>2,207 entries compared across French, English, Sanskrit, Tibetan, Korean, Japanese, Chinese, and Vietnamese.</p><a class="update-link" href="/en/databases/multilingual-buddhist-art-dictionary.html">Explore dictionary →</a></div>

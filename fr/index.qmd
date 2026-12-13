@@ -42,10 +42,7 @@ format:
 <section class="updates">
   <div class="updates-head"><h2>Dernières nouveautés</h2><a href="/fr/carnet.html">Voir toutes les nouveautés →</a></div>
   <div class="updates-grid">
-    <article class="update-card">
-      <img class="update-thumb" src="/assets/images/buddhist-architecture-five-monuments-20261019.jpg" alt="Monuments bouddhiques d’Inde et d’Asie orientale" loading="lazy">
-      <div><div class="update-type">Dossier thématique</div><h3>Histoire de l’architecture bouddhique</h3><p>Une histoire visuelle et comparée de l’architecture bouddhique en Inde, en Chine, en Corée, au Japon et au Viêt Nam, organisée en huit grandes parties.</p><a class="update-link" href="/fr/cartes/histoire-architecture-bouddhique.html">Voir le dossier →</a></div>
-    </article>
+    
     <article class="update-card">
       <img class="update-thumb" src="/assets/images/buddhist-art-dictionary-vignette.webp" alt="Dictionnaire multilingue de l’art bouddhique" loading="lazy">
       <div><div class="update-type">Base de données</div><h3>Dictionnaire multilingue de l’art bouddhique</h3><p>2 207 entrées comparées en français, anglais, sanskrit, tibétain, coréen, japonais, chinois et vietnamien.</p><a class="update-link" href="/fr/bases/dictionnaire-multilingue-art-bouddhique.html">Explorer le dictionnaire →</a></div>
